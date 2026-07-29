@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi 👋, I'm Ishwar Malviya
 
-<!--
-**ishwarmalviya/ishwarmalviya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at **NIT Agartala**
 
-Here are some ideas to get you started:
+💻 Passionate about **Java Backend** and **Full-Stack Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently building **AI-powered** and **Spring Boot** applications.
+
+## 🌱 Currently Learning
+- Spring Boot
+- React.js
+- Docker
+- System Design
+- DSA
+
+## 🛠️ Tech Stack
+**Languages:** Java, C++, SQL, JavaScript
+
+**Frameworks:** Spring Boot, React
+
+**Tools:** Git, Docker, PostgreSQL, VS Code
+
+## 🏆 Achievements
+- 🏅 SIH Internal Hackathon – Top 45 Teams
+- 💼 Software Development Intern @ NIC Agartala
+
+## 📫 Connect with Me
+📧 **ishwar.mca.nita@gmail.com**
+
+💼 LinkedIn: *www.linkedin.com/in/ishwar-malviya-4b88b2324*
+
+⭐ *Code • Learn • Build • Repeat*
